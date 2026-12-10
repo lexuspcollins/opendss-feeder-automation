@@ -1,0 +1,12 @@
+// OpenDSS Feeder Automation Project - exported by opendss-designer
+// Compile this file with OpenDSS / OpenDSSDirect, then: solve
+
+clear
+set defaultbasefrequency=60
+new circuit.opendss_feeder_automation_project basekv=12.47 pu=1 angle=0 phases=3 bus1=distribution_bus_12_47_kv mvasc3=2000 mvasc1=2100
+set maxiterations=100 maxcontroliter=100
+set voltagebases=[12.47]
+calcvoltagebases
+
+set mode=snapshot
+solve
